@@ -36,6 +36,11 @@ public class Move : MonoBehaviour
         if (Input.GetKey(KeyCode.LeftShift))
         {
             speed += 6f;
+        
+        }
+        if (Input.GetKeyUp(KeyCode.Escape))
+        {
+            Time.timeScale = 0
         }
     }
 }
