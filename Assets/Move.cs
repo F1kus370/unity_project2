@@ -40,7 +40,7 @@ public class Move : MonoBehaviour
         }
         if (Input.GetKeyUp(KeyCode.Escape))
         {
-            Time.timeScale = 0
+            Time.timeScale = 0;
         }
     }
 }
